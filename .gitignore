@@ -3,11 +3,49 @@
 Cargo.lock
 **/*.rs.bk
 
-# Dictionary cache
+# Sensitive payload and function files
+data/
+fr-load.txt
+es-load.txt
+function-encoder.py
+*-payload.txt
+*-load.txt
+load.txt
+payload.txt
+
+# Encoder/decoder tools (sensitive)
+tools/encoders/DECODER-USAGE.md
+toos/tests/decoder_test
+toos/tests/decoder_test.rs
+toos/tests/encoded_test.rs
+simple_decoder/
+functions/
+
+# Dictionary and cache files
 dictionary.txt
 dictionary_cache.txt
+*-dictionary.txt
+dictionary_*.txt
 
-load.txt
+# Documentation with sensitive info
+README-Dictionary-Functions.md
+MODIFICATION-SUMMARY.md
+FILE-MAPPING-VERIFICATION.md
+PROJECT-ORGANIZATION.md
+DECODER-USAGE.md
+README-*.md
+
+# Build outputs and binaries
+build/
+release/
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+rust-run
+rust-run.exe
+
 # System and editor files
 .DS_Store
 .idea/
@@ -15,13 +53,24 @@ load.txt
 *.swp
 *~
 thumbs.db
+/__pycache__/
 
-# Binary files that might be created during testing
-*.exe
-*.dll
-*.so
-*.dylib
-*.bin
-
-# Build scripts output
+# Build and debug files
 *.log
+*.pdb
+*.obj
+*.o
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.#*
+\#*#
+
+# Archives that might contain sensitive data
+*.zip
+*.tar.gz
+*.tar.bz2
+*.rar
+*.7z
