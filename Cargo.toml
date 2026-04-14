@@ -16,7 +16,7 @@ windows-sys = { version = "0.48", features = [
     "Win32_System_Diagnostics_Debug",
     "Win32_System_LibraryLoader"
 ] }
-rand = "0.8"
+rand = "0.9"
 
 [profile.release]
 opt-level = 3
